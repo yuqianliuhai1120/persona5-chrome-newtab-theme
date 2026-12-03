@@ -32,7 +32,7 @@ MIT License。全文见 `LICENSE`。
 
 ## English
 
-This repo has two Persona 5–style Chrome new tab pages (the original and a higher-contrast red-and-black variant) and a red-and-black toolbar theme.
+A Persona 5–style Chrome setup for Persona fans. This repo has two new tab pages (the original and a higher-contrast red-and-black variant) and a red-and-black toolbar theme.
 
 Do not load the repo root. Open `chrome://extensions`, turn on Developer mode at the top right, click "Load unpacked", and pick one of the folders below.
 
