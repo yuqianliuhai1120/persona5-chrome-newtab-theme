@@ -2,6 +2,18 @@
 
 P5风格chrome浏览器，女神异闻录爱好者必备
 
+![Persona 5 风格新标签页 / Persona 5–style new tab](docs/screenshots/newtab.webp)
+
+*newtab/：新标签页。Live 倒计时显示的是自带的示例数据。 / New tab page. The countdown shows bundled sample data.*
+
+![高对比红黑变体 / Higher-contrast red-and-black variant](docs/screenshots/newtab-redblack.webp)
+
+*newtab-redblack/：高对比红黑变体。 / Higher-contrast red-and-black variant.*
+
+![红黑主题 / Red-and-black theme](docs/screenshots/theme.png)
+
+*theme/：红黑主题，浏览器窗口顶部的效果。 / The theme applied to the top of a browser window.*
+
 [中文](#中文) · [English](#english)
 
 ## 中文

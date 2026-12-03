@@ -2,6 +2,10 @@
 
 功能和原版相同，配色对比度更高，去掉了黄色。可以和原版并排加载。当前版本 1.3.0。
 
+![高对比红黑变体 / Higher-contrast variant](../docs/screenshots/newtab-redblack.webp)
+
+*Live 倒计时显示的是自带的示例数据。 / The countdown shows bundled sample data.*
+
 [中文](#中文) · [English](#english)
 
 ## 中文
