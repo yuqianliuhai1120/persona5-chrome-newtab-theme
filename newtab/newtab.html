@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>新しいタブ</title>
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+  <main>
+    <aside id="live" class="live" hidden aria-label="次のライブ">
+      <a id="live-main" class="live-main" target="_blank" rel="noopener">
+        <span class="live-tag">NEXT LIVE</span>
+        <span class="live-count" id="live-count"></span>
+        <span class="live-artist" id="live-artist"></span>
+        <span class="live-title" id="live-title"></span>
+        <span class="live-meta" id="live-meta"></span>
+      </a>
+      <ol id="live-next" class="live-next"></ol>
+      <button type="button" id="live-src" class="live-src" title="倒计时设置"></button>
+    </aside>
+    <section class="clock-block" aria-live="polite">
+      <h1 class="time" id="time">
+        <span class="h">00</span><span class="colon" aria-hidden="true">:</span><span class="m">00</span>
+      </h1>
+      <p class="date" id="date"></p>
+    </section>
+    <div class="dock">
+      <nav id="shortcuts" class="shortcuts" aria-label="ショートカット" hidden></nav>
+      <form id="search" action="#" method="get" role="search">
+        <input type="search" id="q" name="q" aria-label="検索" maxlength="2048" autofocus>
+        <button type="submit" aria-label="検索">
+          <span class="go" aria-hidden="true"></span>
+        </button>
+      </form>
+    </div>
+  </main>
+  <script src="lives-core.js"></script>
+  <script src="newtab.js"></script>
+  <script src="live.js"></script>
+</body>
+</html>

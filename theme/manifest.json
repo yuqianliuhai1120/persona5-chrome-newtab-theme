@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "紅黒",
+  "version": "1.0.0",
+  "description": "Red and black tab strip and toolbar.",
+  "theme": {
+    "colors": {
+      "frame": [213, 22, 30],
+      "frame_inactive": [40, 12, 14],
+      "frame_incognito": [17, 17, 17],
+      "frame_incognito_inactive": [11, 11, 11],
+      "toolbar": [11, 11, 11],
+      "toolbar_button_icon": [255, 255, 255],
+      "tab_text": [255, 255, 255],
+      "tab_background_text": [255, 255, 255],
+      "bookmark_text": [255, 255, 255],
+      "ntp_background": [11, 11, 11],
+      "ntp_text": [255, 255, 255],
+      "ntp_link": [213, 22, 30],
+      "omnibox_background": [255, 255, 255],
+      "omnibox_text": [11, 11, 11],
+      "button_background": [11, 11, 11]
+    },
+    "tints": {
+      "buttons": [0, 0, 0.95]
+    }
+  }
+}
